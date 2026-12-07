@@ -27,7 +27,7 @@ run(['ffmpeg', '-loglevel', 'error', '-y',
      '-f', 'lavfi', '-i', f'sine=frequency=110:duration={TOTAL}',
      '-filter_complex',
      '[0]lowpass=f=420,highpass=f=60,volume=0.55,tremolo=f=0.13:d=0.55[wind];'
-     '[1]volume=0.10,tremolo=f=0.07:d=0.4[a];[2]volume=0.06,tremolo=f=0.11:d=0.5[b];[3]volume=0.035,tremolo=f=0.05:d=0.6[c];'
+     '[1]volume=0.10,tremolo=f=0.1:d=0.4[a];[2]volume=0.06,tremolo=f=0.11:d=0.5[b];[3]volume=0.035,tremolo=f=0.12:d=0.6[c];'
      f'[wind][a][b][c]amix=inputs=4:normalize=0,afade=t=in:d=2,afade=t=out:st={TOTAL - 3}:d=3,aformat=channel_layouts=stereo[out]',
      '-map', '[out]', '-ar', '48000', amb])
 
