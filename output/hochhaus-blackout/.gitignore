@@ -1,0 +1,6 @@
+*.mp4
+*.m4a
+*.wav
+render/segs/
+thumb_full.png
+audio/*.mp3
