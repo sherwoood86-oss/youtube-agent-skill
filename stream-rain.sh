@@ -4,12 +4,12 @@
 #
 # Запуск:
 #   export YT_KEY="ключ-трансляции-из-YouTube-Studio"
-#   ./stream-rain.sh                 # транслирует rain-loop-stream.mp4
+#   ./stream-rain.sh                 # транслирует Jungle-Rain-Live.mp4
 #   ./stream-rain.sh другой.mp4      # или любой другой ролик
 #
 # Остановить: Ctrl+C (дважды, если перезапуск уже начался).
 
-VIDEO="${1:-rain-loop-stream.mp4}"
+VIDEO="${1:-Jungle-Rain-Live.mp4}"
 
 if [ -z "$YT_KEY" ]; then
   echo "Нет ключа трансляции. Сначала выполни: export YT_KEY=\"твой_ключ\"" >&2
