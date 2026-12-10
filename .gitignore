@@ -1,3 +1,7 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# Rendered stream videos (large, kept out of git)
+rain-loop.mp4
+rain-loop-stream.mp4
